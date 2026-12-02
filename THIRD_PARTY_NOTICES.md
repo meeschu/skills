@@ -403,3 +403,22 @@ This license becomes null and void if any of the above conditions are not met.
 DISCLAIMER
 
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.  
+---
+
+## claude-bughunter (vendored skills)
+
+The 85 skills registered under the `claude-bughunter` plugin in
+`.claude-plugin/marketplace.json` are vendored from:
+
+- **Project:** Claude-BugHunter
+- **Author:** Sachin Sharma (https://github.com/elementalsouls)
+- **Upstream:** https://github.com/elementalsouls/Claude-BugHunter
+- **Skill content license:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+  — https://creativecommons.org/licenses/by/4.0/
+- **Code/scripts license:** MIT License, Copyright (c) 2026 Sachin Sharma
+
+Only the `skills/` tree was vendored (SKILL.md files, their `references/`
+and `scripts/`). The upstream engine, CLI (`cbh`), HackerOne MCP server,
+slash commands, evaluation harness and verification labs were NOT included.
+Skill content is used unmodified. Required CC BY 4.0 attribution is provided
+by this notice.
