@@ -403,3 +403,12 @@ This license becomes null and void if any of the above conditions are not met.
 DISCLAIMER
 
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.  
+---
+
+## brag (skills/brag, skills/brag-slim)
+
+Vendored from https://github.com/latent-spaces/brag (commit 0637943). MIT License, Copyright (c) 2026 Shunit Haviv Hakimi. Full text in `skills/brag/LICENSE.txt`.
+
+Bundled music in `skills/brag/assets/music/`: "Happy Beats / Business Moves" (Vol. 1, 9, 10, 11, 12) by Sascha Ende (https://ende.app/en), licensed under CC BY 4.0. Credit: "Music: Sascha Ende, ende.app (CC BY 4.0)".
+
+Bundled sound effects in `skills/brag/assets/sfx/`: Kenney (https://kenney.nl/), CC0.

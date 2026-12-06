@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -49,6 +48,16 @@
       "strict": false,
       "skills": [
         "./skills/claude-api"
+      ]
+    },
+    {
+      "name": "brag",
+      "description": "Turn the current project into a short, shareable launch video. Includes /brag (Hyperframes) and /brag-slim. Vendored from latent-spaces/brag (MIT).",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/brag",
+        "./skills/brag-slim"
       ]
     }
   ]
