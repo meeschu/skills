@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -50,6 +49,25 @@
       "skills": [
         "./skills/claude-api"
       ]
+    },
+    {
+      "name": "api-anything",
+      "description": "Call websites through their own data requests (shared operation catalog, learn missing ops). Vendored from goodnight000/api-anything (MIT); MCP server pinned to api-anything@0.6.1.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/api-anything"
+      ],
+      "mcpServers": {
+        "api-anything": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "api-anything@0.6.1",
+            "mcp"
+          ]
+        }
+      }
     }
   ]
 }
