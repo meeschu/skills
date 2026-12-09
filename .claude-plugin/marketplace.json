@@ -50,6 +50,15 @@
       "skills": [
         "./skills/claude-api"
       ]
+    },
+    {
+      "name": "agent-harness",
+      "description": "Agent harness engineering reference (CC BY-SA 4.0, adapted from claude-code-ultimate-guide)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agent-harness"
+      ]
     }
   ]
 }
